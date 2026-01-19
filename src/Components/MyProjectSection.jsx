@@ -1,38 +1,48 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import project1 from "../assets/project1.jpg";
-import project2 from "../assets/project2.webp";
-import project3 from "../assets/project3.jfif";
+import project1 from "../assets/islamic.png";
+import project2 from "../assets/trusteasyloan.png";
+import project3 from "../assets/toystore.png";
 import project4 from "../assets/project4.webp";
 import project5 from "../assets/project5.jpg";
-import project6 from "../assets/project6.jpg";
+
 
 const allProjects = [
-  {
-    id: 1,
-    category: "UI/UX",
-    title: "App Interface",
+    {
+    id: 5,
+    category: "Web Design",
+    title: "E-commerce Website",
     img: project1,
-    description: "A clean and modern app interface for a productivity app.",
-    tools: ["Figma", "Adobe XD"],
-    live: "#",
-    github: "#",
+    description: "Responsive e-commerce site with product showcase and checkout.",
+    tools: ["React.js", "Tailwind CSS", "Stripe"],
+    live: "https://scintillating-syrniki-75f90b.netlify.app/",
+    github: "https://github.com/mdsujonislam666/islamic-corner",
   },
   {
     id: 2,
     category: "Web Design",
-    title: "Corporate Website",
+    title: "TrustEasy Loan Website",
     img: project2,
     description: "Corporate website with responsive layout and interactive sections.",
     tools: ["React.js", "Tailwind CSS"],
-    live: "#",
-    github: "#",
+    live: "https://trusteasy-loan.web.app/",
+    github: "https://github.com/mdsujonislam666/TrustEasy-loan-client",
+  },
+      {
+    id: 1,
+    category: "Web Design",
+    title: "E-commerce Website",
+    img: project3,
+    description: "Responsive e-commerce site with product showcase and checkout.",
+    tools: ["React.js", "Tailwind CSS", "Stripe"],
+    live: "https://tiny-sawine-2636e4.netlify.app/",
+    github: "https://github.com/mdsujonislam666/islamic-corner",
   },
   {
     id: 3,
     category: "App Design",
     title: "Mobile App Design",
-    img: project3,
+    img: project5,
     description: "UI design for a mobile app with smooth navigation flow.",
     tools: ["Figma", "Illustrator"],
     live: "#",
@@ -48,29 +58,11 @@ const allProjects = [
     live: "#",
     github: "#",
   },
-  {
-    id: 5,
-    category: "Web Design",
-    title: "E-commerce Website",
-    img: project5,
-    description: "Responsive e-commerce site with product showcase and checkout.",
-    tools: ["React.js", "Tailwind CSS", "Stripe"],
-    live: "#",
-    github: "#",
-  },
-  {
-    id: 6,
-    category: "UI/UX",
-    title: "Dashboard UI",
-    img: project6,
-    description: "Analytics dashboard UI with charts, tables, and widgets.",
-    tools: ["Figma", "React.js"],
-    live: "#",
-    github: "#",
-  },
+
+
 ];
 
-const categories = ["All", "UI/UX", "Web Design", "App Design", "Graphic Design"];
+const categories = ["All", "Web Design", "App Design", "Graphic Design"];
 
 const MyProjectSection = () => {
   const [activeCategory, setActiveCategory] = useState("All");

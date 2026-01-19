@@ -8,7 +8,6 @@ import project5 from "../assets/project5.jpg";
 import project6 from "../assets/project6.jpg";
 
 const allProjects = [
-  { id: 1, category: "UI/UX", title: "App Interface", img: project1 },
   { id: 2, category: "Web Design", title: "Corporate Website", img: project2 },
   { id: 3, category: "App Design", title: "Mobile App Design", img: project3 },
   { id: 4, category: "Graphic Design", title: "Branding Kit", img: project4 },
@@ -16,7 +15,7 @@ const allProjects = [
   { id: 6, category: "UI/UX", title: "Dashboard UI", img: project6 },
 ];
 
-const categories = ["All", "UI/UX", "Web Design", "App Design", "Graphic Design"];
+const categories = ["All", "Web Design", "App Design", "Graphic Design"];
 
 const MyProject = () => {
   const [activeCategory, setActiveCategory] = useState("All");

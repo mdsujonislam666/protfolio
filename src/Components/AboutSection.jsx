@@ -1,5 +1,8 @@
+import { RiNextjsFill, RiReactjsLine, RiTailwindCssFill } from "react-icons/ri";
 import banner from "../assets/banner.jpg";
 import { motion } from "framer-motion";
+import { FaCss3Alt, FaHtml5, FaNodeJs } from "react-icons/fa";
+import { SiFirebase, SiMongodb } from "react-icons/si";
 
 const SkillBar = ({ title, value }) => {
   return (
@@ -32,29 +35,38 @@ const AboutSection = () => {
 
           {/* Skills */}
           <div className="space-y-4 mb-6 text-gray-100">
-            <SkillBar title="UX" value="90%" />
             <SkillBar title="Website Design" value="85%" />
             <SkillBar title="App Design" value="80%" />
             <SkillBar title="Graphic Design" value="75%" />
           </div>
 
           {/* Additional Info */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-100">
+          <div className="grid grid-cols-1 gap-6 text-gray-100">
             <div>
-              <h3 className="font-semibold text-lg mb-2">Experience</h3>
-              <p>5+ years working in digital design and front-end development.</p>
+              <h3 className="font-semibold text-lg mb-2 text-blue-500">Education</h3>
+              <p className="text-xl font-bold">Diploma in Computer Science & Engineering</p>
+              <ul>
+                <ol><span className="font-bold text-white">Institute Name:</span> Mangrove institute of science and technology</ol>
+                <li><span className=" font-bold">Session:</span>22-23</li>
+              </ul>
             </div>
             <div>
-              <h3 className="font-semibold text-lg mb-2">Education</h3>
-              <p>Diploma in Engineering and specialized courses in UI/UX design.</p>
+              <h3 className="font-semibold text-lg mb-2 text-blue-500">Achievements</h3>
+              <p>I have completed more than 15+ projects for my skill development.</p>
             </div>
             <div>
-              <h3 className="font-semibold text-lg mb-2">Achievements</h3>
-              <p>Designed 20+ projects for clients worldwide with high satisfaction.</p>
-            </div>
-            <div>
-              <h3 className="font-semibold text-lg mb-2">Tools</h3>
-              <p>Figma, Adobe XD, Photoshop, Illustrator, React.js, Tailwind CSS.</p>
+              <h3 className="font-semibold text-lg mb-2 text-blue-500">Skill's</h3>
+              <div className="flex flex-col lg:flex-row gap-3">
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><RiTailwindCssFill size={25}/></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><FaHtml5 size={25}/></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><FaCss3Alt size={25} /></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><RiReactjsLine size={25}/></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><FaNodeJs size={25}/></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><RiNextjsFill size={25}/></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><SiMongodb size={25}/></div>
+              <div className="px-6 py-1 bg-orange-500 w-20 rounded-xl"><SiFirebase size={25}/></div>
+              </div>
+
             </div>
           </div>
         </div>

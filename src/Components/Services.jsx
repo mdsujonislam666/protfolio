@@ -14,7 +14,6 @@ const ServiceCard = ({ title, desc }) => {
 
 const Services = () => {
   const services = [
-    { title: "UI/UX Design", desc: "Crafting modern, intuitive, and user-friendly interfaces." },
     { title: "Web Design", desc: "Responsive, fast-loading, and visually appealing websites." },
     { title: "App Design", desc: "Clean, functional, and engaging mobile app interfaces." },
     { title: "Graphic Design", desc: "Creative visuals and branding that stand out." },
@@ -29,7 +28,7 @@ const Services = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-4 md:px-0">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-4 md:px-0">
         {services.map((service) => (
           <ServiceCard key={service.title} {...service} />
         ))}
